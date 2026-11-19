@@ -1,6 +1,6 @@
 # TrendSurfers Portfolio Manager
 
-> A professional desktop application for MetaTrader 5 traders — build, calibrate, and deploy risk-optimized multi-strategy portfolios. **Now with multi-broker backtesting, a guided MT5 setup, and a one-click AI setup that runs your backtests *and* reads the results (3.4.1 preview).**
+> A professional desktop application for MetaTrader 5 traders — build, calibrate, and deploy multi-strategy portfolios that are risk-balanced in backtests. **Now with multi-broker backtesting, a guided MT5 setup, and a one-click AI setup that runs your backtests *and* reads the results (3.4.1 preview).**
 
 **Website:** [trendsurfers.io](https://trendsurfers.io/)
 
@@ -10,9 +10,9 @@
 
 ## What Is It?
 
-**TrendSurfers Portfolio Manager** is a Windows desktop app designed for systematic MT5 traders who run multiple strategies together. Instead of managing each strategy in isolation, the app helps you combine them into a single balanced portfolio — with equalized drawdowns, correct lot sizing, and calibration to your exact risk tolerance.
+**TrendSurfers Portfolio Manager** is a Windows desktop app designed for systematic MT5 traders who run multiple strategies together. Instead of managing each strategy in isolation, the app helps you combine them into a single balanced portfolio — with equalized drawdowns and lot sizes calculated from your account size and drawdown target.
 
-The result: a set of ready-to-deploy `.set` files where every strategy contributes equally to the portfolio's risk, and the total drawdown stays within your defined target.
+The result: a set of ready-to-deploy `.set` files where every strategy contributes equally to the portfolio's risk in your backtests. Portfolio Manager sizes each strategy so that the combined drawdown in your backtests meets the target you set. Future drawdowns can be larger.
 
 ---
 
@@ -77,8 +77,8 @@ A guided 5-step process from raw strategies to a deployable portfolio:
 | **Setup** | Import strategy `.set` files, select symbol, configure backtest parameters |
 | **Backtest All** | Run each strategy at a uniform base lot to measure individual drawdown |
 | **Strategies Balancer** | Scale lots to equalize max drawdown across all strategies |
-| **Calibration** | Compute `LotSizeStep` for each strategy to hit a target DD% on any account size |
-| **Validation** | Run confirmation backtests to verify calibration is correct |
+| **Calibration** | Calculate lot sizes for a target drawdown at any account size, in backtests (`LotSizeStep` for each strategy) |
+| **Validation** | Run confirmation backtests and compare the result with your target |
 | **Export** | Package calibrated `.set` files and all backtest reports |
 
 ### 📊 Portfolio Calculator
